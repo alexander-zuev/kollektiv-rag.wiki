@@ -1,6 +1,8 @@
 # RAG Docs Roadmap
 
-## 🚂 v0.2.0 (Next Release) - NOT FINAL
+Roadmap is subject to change at the discretion of the PO.
+
+## 🚂 v0.2.0 (Next Release) 
 
 ### ⚙️ Features
 1. [ ] Git sync

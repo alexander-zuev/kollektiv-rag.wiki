@@ -1,4 +1,4 @@
-# RAG Docs Roadmap
+# OmniClaude Roadmap
 
 Roadmap is subject to change at the discretion of the PO.
 
@@ -54,7 +54,7 @@ Roadmap is subject to change at the discretion of the PO.
 ## Completed Releases
 
 ### 🚂 V0.1.0 - Initial release
-Initial release of RAG Docs with the following features:
+Initial release of OmniClaude with the following features:
 - crawling of documentation with FireCrawl
 - custom markdown chunking
 - embedding and storage with ChromaDB

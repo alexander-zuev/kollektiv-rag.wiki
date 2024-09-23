@@ -4,6 +4,10 @@ Roadmap is subject to change at the discretion of the PO.
 
 ## 🚂 v0.2.0 (Next Release) 
 
+### User flows
+1. Smart sync of web content using `@docs` command
+2. Smart sync of git repos with automatic updates using `@gitsync` command
+
 ### ⚙️ Features
 1. [ ] Automate ingestion pipeline
     - automate the pipeline from URL to embedding and loading
@@ -38,9 +42,9 @@ Roadmap is subject to change at the discretion of the PO.
    - Baseline performance established for each doc set
 
 ### 🖥️ UX Improvements
-1. [ ] Output streaming 
-2. [ ] Tool result streaming / output
-2. [ ] Improved terminal output (using colorama)
+1. [X] Output streaming 
+2. [X] Tool result streaming / output
+2. [X] Improved terminal output (using colorama)
 3. [ ] Chainlit UI implementation
 
 ### 🏗️ Refactoring

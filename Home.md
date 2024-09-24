@@ -2,7 +2,7 @@
 
 Roadmap is subject to change at the discretion of the PO.
 
-## 🚂 v0.2.0 (Next Release) 
+## 🚂 v0.2.0 (WIP) 
 
 ### User flows
 1. Smart sync of web content using `@docs` command

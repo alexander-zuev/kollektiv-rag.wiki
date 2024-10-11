@@ -1,12 +1,21 @@
 # OmniClaude Roadmap
 
-Roadmap is subject to change at the discretion of the PO.
+Roadmap is subject to change.
 
 ## 🚂 v0.2.0 (WIP) 
 
+### Big idea
+0.2.0 will give the user the easiest way to chat with web content (primarily documentation) with a nice, simple web UI (based on Chainlit). It will be offered in two options:
+- open-source solution for DIY enthusiasts - free to use and setup on your own
+- a showcase web app with a set of indexed documents focusing on AI agents, AI, LLM framework - covering the full lifecycle 
+
+### Deployment
+- Self-hosted: clone repo & setup your self
+- Web-app: hosted solution with +30 AI / LLM / AI-agent focused libraries to work with
+
 ### User flows
-1. Smart sync of web content using `@docs` command
-2. Smart sync of git repos with automatic updates using `@gitsync` command
+1. Index web content via `@docs` command
+
 
 ### ⚙️ Features
 1. [ ] Automate ingestion pipeline
@@ -23,9 +32,10 @@ Roadmap is subject to change at the discretion of the PO.
     - Improve chunking quality (token, header preservation)
     - Try out Unstructured.io
 
-4. [ ] Git sync (Optional)
+4. [ ] Git sync 
     - Allow syncing of a Git repo a-la Claude enterprise style
     - @repo -> setup indexing of a github repo 
+
 
 ### 🔎 Search Relevancy
 1. [ ] Improve stability of RAG calls
@@ -51,9 +61,19 @@ Roadmap is subject to change at the discretion of the PO.
 1. [X] Research the need to transition to LangChain [WON'T DO -> LCEL, WHY RE-INVENT THE WHEEL?]
 2. [ ] Refactor code to use LlamaIndex for search & retrieval
 
+### 📊 Research
+1. [ ] Setup basic telemetry for open-source app with public dashboards
+
+
+***
+
+
 ## Future Releases (Backlog)
 
-[List future features or improvements will be linked here]
+V0.3.0 - Chat with a GitHub repo via a web interface
+V0.4.0 - Confluence agent to chat with company docs
+V0.5.0 - Open-source plugin that can be installed on any website to instantly give it LLM + RAG over site content, securely, privately
+
 
 ## Completed Releases
 

@@ -2,7 +2,7 @@
 
 Roadmap is subject to change.
 
-## 🚂 v0.2.0 (WIP) 
+## 🚂 v0.2.0 (WIP) - Open-source "Ask AI" for your content
 
 ### Big idea
 0.2.0 will give the user the easiest way to chat with web content (primarily documentation) with a nice, simple web UI (based on Chainlit). It will be offered in two options:

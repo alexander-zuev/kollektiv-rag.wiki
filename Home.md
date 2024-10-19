@@ -1,4 +1,4 @@
-# OmniClaude Roadmap
+# Kollektiv Roadmap
 
 Roadmap is subject to change.
 
@@ -78,7 +78,7 @@ V0.5.0 - Open-source plugin that can be installed on any website to instantly gi
 ## Completed Releases
 
 ### 🚂 V0.1.0 - Initial release
-Initial release of OmniClaude with the following features:
+Initial release of Kollektiv (called OmniClaude back then) with the following features:
 - crawling of documentation with FireCrawl
 - custom markdown chunking
 - embedding and storage with ChromaDB
